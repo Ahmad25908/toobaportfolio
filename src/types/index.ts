@@ -5,6 +5,8 @@ export interface Skill {
   level: SkillLevel;
   category: "Programming language" | "Web";
   description: string;
+  /** Topics on the learning path (goals, not claims of mastery). */
+  topics: string[];
 }
 
 export type ProjectStatus = "Planned" | "In progress" | "Completed";
